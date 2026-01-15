@@ -1,0 +1,40 @@
+<div xmlns:th="http://www.thymeleaf.org" th:replace="~{layout/main :: dynamic(~{::main})}">
+    <main>
+        <div class="card shadow-sm">
+            <div class="row g-0">
+                <div class="col-md-5 p-4 text-center">
+                    <img src="https://via.placeholder.com/400x400?text=iPhone+Detail" class="img-fluid rounded" alt="...">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body p-4">
+                        <h2 class="card-title fw-bold">iPhone 15 Pro Max 256GB</h2>
+                        <p class="text-muted">Thương hiệu: Apple | Mã SP: IP15PM</p>
+                        
+                        <h3 class="text-danger my-3">29.990.000đ <small class="text-muted fs-6 text-decoration-line-through">34.990.000đ</small></h3>
+                        
+                        <p class="card-text">
+                            Màn hình: 6.7 inch, Super Retina XDR<br>
+                            Chip: Apple A17 Pro<br>
+                            RAM: 8GB - ROM: 256GB<br>
+                            Pin: 4422 mAh
+                        </p>
+
+                        <div class="d-flex align-items-center mb-4">
+                            <label class="me-3 fw-bold">Số lượng:</label>
+                            <input type="number" class="form-control w-25" value="1" min="1">
+                        </div>
+
+                        <div class="d-grid gap-2 d-md-block">
+                            <button class="btn btn-primary btn-lg px-4 me-2"><i class="bi bi-cart-plus"></i> Thêm vào giỏ</button>
+                            <button class="btn btn-danger btn-lg px-4">Mua ngay</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5">
+            <h4>Sản phẩm tương tự</h4>
+            </div>
+    </main>
+</div>
